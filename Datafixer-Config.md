@@ -1,7 +1,7 @@
 ## About
 This config is a port of the mod [Configurable Data Fixers](https://modrinth.com/mod/configurable-data-fixers)
 
-This config gives the ability to convert registered IDs.
+This config gives the ability to convert registered IDs.\
 For context, each block, entity, item, biome, dimension, etc. are each registered with a unique ID. (Ex: minecraft:diamond_pickaxe)
 
 This config works with vanilla registries as well as modded registries added through Fabric's Registry API.
