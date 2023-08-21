@@ -2,8 +2,9 @@
 This config is a port of the mod [Configurable Data Fixers](https://modrinth.com/mod/configurable-data-fixers)
 
 This config gives the ability to convert registered IDs.
+For context, each block, entity, item, biome, dimension, etc. are each registered with a unique ID. (Ex: minecraft:diamond_pickaxe)
 
-This config works with vanilla registries as well as modded registries added through Fabric's registry API.
+This config works with vanilla registries as well as modded registries added through Fabric's Registry API.
 Can be useful for modpacks as mods are often changed.
 
 A more advanced "schema" format is available with the types `block`, `biome`, `entity`, and `item`, however it is recommended to use registry fixers for items. Using the item schema fixer can result in items being removed from containers.
