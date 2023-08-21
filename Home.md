@@ -1,4 +1,4 @@
-Welcome to the Configurable-Everything wiki!
+Welcome to the Configurable Everything wiki!
 
 ## Config info
 
