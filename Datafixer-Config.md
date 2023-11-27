@@ -60,7 +60,7 @@ Here is the config format:
 
 ```
 
-The config file can be found at `./config/configurable_everything/datafixer.json`
+The config file can be found at `./config/configurable_everything/datafixer.json5`
 The config file will have examples set up for you.
 
 Note: Entries in the config will only convert if the `old_id` is not found in the game. Ex: If you have `old_id` set to `minecraft:grass_block` and `new_id` set to `minecraft:stone`, grass blocks will stay the same.
