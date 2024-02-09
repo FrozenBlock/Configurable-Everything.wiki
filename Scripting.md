@@ -41,3 +41,7 @@ To use the properties of another block, replace `Properties.of()` with `Properti
 ## Add an Item
 
 This is only possible in 1.1.
+
+## Config modifications
+
+This is only possible in 1.1.
