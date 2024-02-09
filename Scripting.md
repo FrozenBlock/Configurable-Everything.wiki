@@ -19,3 +19,15 @@ After booting the game, there should be a new `scripts` folder in the Configurab
 - Save the file
 - Boot the game and look for “Hello world” in the logs
 - If it appears, congratulations, you made your first script.
+
+***
+
+# Tutorials
+
+## Add a Block
+
+This is only possible in 1.1.
+
+## Add an Item
+
+This is only possible in 1.1.
