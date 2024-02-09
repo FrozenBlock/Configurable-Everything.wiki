@@ -5,6 +5,8 @@ Scripting gives players the ability to modify the game via Kotlin code that is r
 
 It is recommended to become familiar with [Kotlin](https://kotlinlang.org/docs) before proceeding with scripting.
 
+WARNING: Kotlin scripts interacting with Minecraft or mods may break at any point. There is no way to prevent this. If a project updates and it removes something relied on by a script, that script will break.
+
 # Setup
 The first thing to do is to install [Fabric Kotlin Extensions](https://modrinth.com/mod/fabric-kotlin-extensions). This mod provides the required dependencies for scripting to function.
 
@@ -27,6 +29,14 @@ After booting the game, there should be a new `scripts` folder in the Configurab
 ## Add a Block
 
 This is only possible in 1.1.
+
+A block can be added by adding the following code to a script
+```kotlin
+Registry.register(BuiltInRegistries.BLOCK, ResourceLocation(“example:block”), Block(Properties.of()))
+```
+This will create a block with the default block properties. To change the block id, change `example:block` in the `ResourceLocation` to a different value. The new value will be what the block is called.
+
+To use the properties of another block, replace `Properties.of()` with `Properties.ofFullCopy(Blocks.DEEPSLATE)`. Please note that `Blocks.DEEPSLATE` is a placeholder. Any block can be used.
 
 ## Add an Item
 
