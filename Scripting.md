@@ -62,3 +62,13 @@ This is only possible in 1.1.
 # File annotations
 
 This section is incomplete.
+
+## Compiler Options
+
+To add compiler options for when the script is compiled, add the following to the top of the script.
+```kotlin
+@file:CompilerOptions(
+    “key”, “value”,
+    “key2”, “value2”
+)
+```
