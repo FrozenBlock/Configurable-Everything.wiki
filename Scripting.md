@@ -24,6 +24,16 @@ After booting the game, there should be a new `scripts` folder in the Configurab
 
 ***
 
+# Remapping
+Remapping converts the obfuscated Minecraft jar into its deobfuscated form.
+
+Configurable Everything uses this to enable great control over the game with scripts. It allows for simply adding blocks, items, entities, and accessing any part of any mod.
+
+Nothing can only be done with remapping. Remapping only renames the code to be more simple to use.
+
+
+To enable remapping, enable `remapping` in the Scripting config. It will require a network connection as it must download the Intermediary and Official Mojang Mappings.
+
 # Tutorials
 
 ## Add a Block
