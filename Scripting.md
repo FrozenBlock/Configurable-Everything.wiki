@@ -55,3 +55,10 @@ This is only possible in 1.1.
 ## Config modifications
 
 This is only possible in 1.1.
+
+
+***
+
+# File annotations
+
+This section is incomplete.
