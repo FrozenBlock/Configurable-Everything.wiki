@@ -1,5 +1,3 @@
-This page is not complete and is scheduled for update 1.1
-
 # About
 Scripting gives players the ability to modify the game via Kotlin code that is run when the game is initializing.
 
