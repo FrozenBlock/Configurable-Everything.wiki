@@ -61,10 +61,17 @@ Config accessors and mutators can be found in `ConfigData`.
 Each config has its own `ConfigData` object, such as `ConfigData.MAIN` or `ConfigData.BIOME_PLACEMENT`  
 However, the Mixins config does not have a `ConfigData` object as it cannot be modified and is useless to access. It is also important to note that `ConfigData.SPLASH_TEXT` should only be accessed in client scripts as an error will occur when accessing it on a server.
 
-A `ConfigData` object has a field `config` of type `Config` (the FrozenLib config class), a function `get()` with type of the specific config (ex: `MainConfig`), and a function `modify(java.util.function.Consumer<T>)` (where `T` is a config class) of type `Unit`.
+A `ConfigData` object has a field `config` of type `Config` (the FrozenLib config class), a function `get()` with type of the specific config (ex: `MainConfig`), and a function `modify((T) -> Unit)` (where `T` is a config class) of type `Unit`.
 
 `get()` will give access to the values of the config, however any changes made to them will not be saved. Each config instance is generated upon each call to support non-saved config modifications.  
-`modify(java.util.function.Consumer<T>)` will register a config modification to the specified config. The consumer will be run each time the config is accessed within scripts or Configurable Everything.
+`modify((T) -> Unit)` will register a config modification to the specified config. The modification function will be run each time the config is accessed within scripts or Configurable Everything.
+
+Here is an example usage of the config API:
+```kotlin
+ConfigData.MAIN.modify { config ->
+   config.biome_placement = true
+}
+```
 
 ***
 
