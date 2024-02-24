@@ -38,8 +38,6 @@ To enable remapping, enable `remapping` in the Scripting config. It will require
 
 ## Add a Block
 
-This is only possible in 1.1.
-
 A block can be added by adding the following code to a script
 ```kotlin
 Registry.register(BuiltInRegistries.BLOCK, ResourceLocation(“example:block”), Block(Properties.of()))
@@ -50,12 +48,23 @@ To use the properties of another block, replace `Properties.of()` with `Properti
 
 ## Add an Item
 
-This is only possible in 1.1.
+An item can be added by adding the following code to a script
+```kotlin
+Registry.register(BuiltInRegistries.ITEM, ResourceLocation("example:item"), Item(Item.Properties()))`
+```
 
-## Config modifications
+## Config access and mutating
 
-This is only possible in 1.1.
+Configurable Everything has its own config scripting API.
 
+Config accessors and mutators can be found in `ConfigData`.  
+Each config has its own `ConfigData` object, such as `ConfigData.MAIN` or `ConfigData.BIOME_PLACEMENT`  
+However, the Mixins config does not have a `ConfigData` object as it cannot be modified and is useless to access. It is also important to note that `ConfigData.SPLASH_TEXT` should only be accessed in client scripts as an error will occur when accessing it on a server.
+
+A `ConfigData` object has a field `config` of type `Config` (the FrozenLib config class), a function `get()` with type of the specific config (ex: `MainConfig`), and a function `modify(java.util.function.Consumer<T>)` (where `T` is a config class) of type `Unit`.
+
+`get()` will give access to the values of the config, however any changes made to them will not be saved. Each config instance is generated upon each call to support non-saved config modifications.  
+`modify(java.util.function.Consumer<T>)` will register a config modification to the specified config. The consumer will be run each time the config is accessed within scripts or Configurable Everything.
 
 ***
 
